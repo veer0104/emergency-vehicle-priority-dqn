@@ -1,0 +1,4 @@
+run_timestamp,ambulance_departure_time,ambulance_travel_time,ambulance_waiting_time,ambulance_stops,avg_car_waiting_time,total_completed_vehicles,episode_reward,steps,action_0_keep,action_1_ns_priority,action_2_ew_priority
+2026-09-16 09:54:49,75.0,42.0,2.0,2,4.34,301,-117.48,128,8,40,80
+2026-09-17 10:21:34,50.0,38.0,0.0,1,4.613333333333333,301,-108.37000000000003,128,5,44,79
+2026-10-23 23:13:50,45.0,41.0,2.0,2,4.373333333333333,301,-122.85,128,5,40,83

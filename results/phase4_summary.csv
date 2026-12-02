@@ -1,0 +1,6 @@
+Metric,Fixed-time,Rule-based,Absolute change (fixed - rule),Percentage improvement
+Ambulance travel time (s),57.17,40.5,16.67,29.15
+Ambulance waiting time (s),18.17,2.0,16.17,88.99
+Ambulance stops,0.67,0.5,0.17,25.0
+Average normal-car waiting time (s),13.84,14.23,-0.39,2.81
+Completed vehicles,301.0,301.0,0.0,0.0

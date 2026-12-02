@@ -1,0 +1,4 @@
+Controller,Mean_ambulance_travel_time,Mean_ambulance_waiting_time,Mean_ambulance_stops,Mean_normal_car_waiting_time,Mean_completed_vehicles
+Fixed-time,57.17,18.17,0.67,13.84,301.0
+Rule-based priority,40.5,2.0,0.5,14.23,301.0
+DQN,33.33,0.0,1.0,4.59,301.0

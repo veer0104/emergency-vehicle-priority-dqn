@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<routes>
+    <!-- Normal blue car -->
+    <vType id="car"
+           vClass="passenger"
+           guiShape="passenger"
+           length="5.0"
+           accel="2.6"
+           decel="4.5"
+           maxSpeed="13.9"
+           color="0,0,1"/>
+
+    <!-- Ambulance vehicle type -->
+    <vType id="ambulance"
+           vClass="emergency"
+           guiShape="emergency"
+           length="6.0"
+           accel="3.0"
+           decel="5.0"
+           maxSpeed="16.7"
+           color="1,0,0"/>
+
+    <!-- Straight routes -->
+    <route id="north_south" edges="N2J J2S"/>
+    <route id="south_north" edges="S2J J2N"/>
+    <route id="east_west" edges="E2J J2W"/>
+    <route id="west_east" edges="W2J J2E"/>
+
+    <!-- Normal traffic flows -->
+    <flow id="north_cars"
+          type="car"
+          route="north_south"
+          begin="0"
+          end="600"
+          vehsPerHour="450"/>
+
+    <flow id="south_cars"
+          type="car"
+          route="south_north"
+          begin="0"
+          end="600"
+          vehsPerHour="450"/>
+
+    <flow id="east_cars"
+          type="car"
+          route="east_west"
+          begin="0"
+          end="600"
+          vehsPerHour="450"/>
+
+    <flow id="west_cars"
+          type="car"
+          route="west_east"
+          begin="0"
+          end="600"
+          vehsPerHour="450"/>
+
+    <!-- One emergency ambulance for testing -->
+    <vehicle id="ambulance_001"
+             type="ambulance"
+             route="north_south"
+             depart="300"
+             color="1,0,0"/>
+</routes>

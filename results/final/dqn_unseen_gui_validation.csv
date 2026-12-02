@@ -1,0 +1,4 @@
+ambulance_departure_time,ambulance_travel_time,ambulance_waiting_time,ambulance_stops,avg_car_waiting_time,total_completed_vehicles,episode_reward,steps,action_0_keep,action_1_ns_priority,action_2_ew_priority
+60,33.0,0.0,1,4.386666666666667,301,-101.44000000000001,129,7,38,84
+180,33.0,0.0,1,4.71,301,-111.06000000000003,129,5,41,83
+300,34.0,0.0,1,4.406666666666666,301,-100.74000000000001,129,6,39,84

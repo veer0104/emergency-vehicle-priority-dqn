@@ -1,0 +1,47 @@
+FINAL EXPERIMENT RESULTS
+
+Three controllers were evaluated across six ambulance departure
+scenarios: 30, 90, 150, 210, 270, and 330 seconds.
+
+Mean performance:
+- Fixed-time controller:
+  Ambulance travel time: 57.17 s
+  Ambulance waiting time: 18.17 s
+  Normal-car waiting time: 13.84 s
+  Completed vehicles: 301.00
+
+- Rule-based priority controller:
+  Ambulance travel time: 40.50 s
+  Ambulance waiting time: 2.00 s
+  Normal-car waiting time: 14.23 s
+  Completed vehicles: 301.00
+
+- DQN controller:
+  Ambulance travel time: 33.33 s
+  Ambulance waiting time: 0.00 s
+  Normal-car waiting time: 4.59 s
+  Completed vehicles: 301.00
+
+DQN vs fixed-time:
+- Ambulance travel time reduction: 41.70%
+- Ambulance waiting-time reduction: 100.00%
+- Normal-car waiting-time reduction: 66.84%
+
+DQN vs rule-based priority:
+- Ambulance travel time reduction: 17.70%
+- Ambulance waiting-time reduction: 100.00%
+- Normal-car waiting-time reduction: 67.74%
+
+Interpretation:
+The DQN controller achieved the lowest mean ambulance travel time
+and eliminated recorded ambulance waiting time in the evaluated
+scenarios. All three controllers completed the same mean number of
+vehicles, indicating that the observed reductions were not obtained
+by reducing throughput. The DQN controller also achieved the lowest
+mean normal-car waiting time in this simulation setup.
+
+Methodological note:
+The DQN was trained using episodes whose ambulance departure times
+were sampled from the same six values used for evaluation. Therefore,
+these results demonstrate in-distribution performance. Additional
+unseen departure-time tests are recommended to assess generalization.
